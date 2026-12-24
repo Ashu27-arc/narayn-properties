@@ -3,7 +3,7 @@ import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 export const metadata: Metadata = {
-  title: "Narayan Properties | Find Your Dream Property",
+  title: "Narayn Properties | Find Your Dream Property",
   description:
     "Discover premium homes, residential properties and commercial spaces with Narayan Properties.",
   icons: { icon: "/narayan-properties-logo.webp" },

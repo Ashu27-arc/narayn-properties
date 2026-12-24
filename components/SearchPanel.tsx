@@ -1,25 +1,12 @@
 "use client";
 import { useState } from "react";
-import { Search, MapPin, ChevronDown } from "lucide-react";
+import { Search, MapPin } from "lucide-react";
 import { useRouter } from "next/navigation";
 export default function SearchPanel() {
-  const [mode, setMode] = useState("Buy");
   const [city, setCity] = useState("Any location");
-  const [kind, setKind] = useState("Property type");
   const router = useRouter();
   return (
     <div className="search-panel">
-      <div className="search-tabs">
-        {["Buy", "Rent", "Commercial"].map((x) => (
-          <button
-            key={x}
-            onClick={() => setMode(x)}
-            className={mode === x ? "active" : ""}
-          >
-            {x}
-          </button>
-        ))}
-      </div>
       <div className="search-fields">
         <label>
           <span>LOCATION</span>
@@ -34,27 +21,13 @@ export default function SearchPanel() {
             </select>
           </div>
         </label>
-        <label>
-          <span>PROPERTY TYPE</span>
-          <div>
-            <ChevronDown size={17} />
-            <select value={kind} onChange={(e) => setKind(e.target.value)}>
-              <option>Property type</option>
-              <option>Apartment</option>
-              <option>Villa</option>
-              <option>Commercial</option>
-            </select>
-          </div>
-        </label>
         <button
           className="button button-gold search-submit"
           onClick={() =>
             router.push(
-              mode === "Rent"
-                ? "/rent"
-                : mode === "Commercial"
-                  ? "/commercial"
-                  : "/buy",
+              city === "Any location"
+                ? "/buy"
+                : `/buy?city=${encodeURIComponent(city)}`,
             )
           }
         >

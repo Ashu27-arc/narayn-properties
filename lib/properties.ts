@@ -62,7 +62,7 @@ export const properties: Property[] = [
     baths: 2,
     area: "1,350 sq.ft.",
     type: "Apartment",
-    status: "For Rent",
+    status: "For Sale",
     image:
       "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=1200&q=85",
     description:
@@ -79,7 +79,7 @@ export const properties: Property[] = [
     baths: 2,
     area: "1,900 sq.ft.",
     type: "Commercial",
-    status: "For Rent",
+    status: "For Sale",
     tag: "Prime Location",
     image:
       "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1200&q=85",

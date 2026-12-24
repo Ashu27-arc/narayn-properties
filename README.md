@@ -37,3 +37,4 @@ This is a frontend theme with sample data. The contact form currently shows a lo
 
 The supplied Narayan Properties logo is stored at `public/narayan-properties-logo.webp`. The theme uses the brand navy `#071B59`, orange `#F47700`, and white.
 # narayan-properties
+# narayn-properties

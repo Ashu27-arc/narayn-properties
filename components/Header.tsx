@@ -4,8 +4,7 @@ import { Menu, Phone } from "lucide-react";
 const links = [
   ["Home", "/"],
   ["About", "/about"],
-  ["Buy", "/buy"],
-  ["Rent", "/rent"],
+  ["Sale", "/buy"],
   ["Commercial", "/commercial"],
   // ["Agents", "/agents"],
   ["Contact", "/contact"],

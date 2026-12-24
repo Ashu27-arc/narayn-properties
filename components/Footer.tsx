@@ -37,8 +37,7 @@ export default function Footer() {
         </div>
         <div>
           <h4>Explore</h4>
-          <Link href="/buy">Buy a property</Link>
-          <Link href="/rent">Rent a property</Link>
+          <Link href="/buy">Properties for sale</Link>
           <Link href="/commercial">Commercial</Link>
           <Link href="/agents">Find an agent</Link>
         </div>
