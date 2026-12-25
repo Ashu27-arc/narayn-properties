@@ -1,20 +1,55 @@
 import type { Metadata } from "next";
+import { Playfair_Display, DM_Sans } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+
+const playfair = Playfair_Display({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  style: ["normal", "italic"],
+  variable: "--font-serif",
+  display: "swap",
+});
+
+const dmSans = DM_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-sans",
+  display: "swap",
+});
+
 export const metadata: Metadata = {
-  title: "Narayn Properties | Find Your Dream Property",
+  title: "Narayn Properties | Luxury Homes, Residential & Commercial Real Estate in Delhi NCR",
   description:
-    "Discover premium homes, residential properties and commercial spaces with Narayan Properties.",
+    "Discover curated luxury homes, villas, apartments, and prime commercial spaces across New Delhi, Gurugram, and Noida with Narayan Properties. Trusted RERA-registered real estate advisory.",
+  keywords: [
+    "Narayan Properties",
+    "luxury real estate Delhi NCR",
+    "homes for sale in Gurugram",
+    "properties in Noida",
+    "New Delhi luxury villas",
+    "commercial real estate India",
+    "RERA registered property advisor",
+  ],
+  openGraph: {
+    title: "Narayan Properties | Find Your Dream Property in Delhi NCR",
+    description:
+      "Exceptional residential and commercial properties thoughtfully matched to the way you want to live.",
+    type: "website",
+    locale: "en_IN",
+    siteName: "Narayan Properties",
+  },
   icons: { icon: "/narayan-properties-logo.webp" },
 };
+
 export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${playfair.variable} ${dmSans.variable}`}>
       <body>
         <Header />
         <main>{children}</main>
