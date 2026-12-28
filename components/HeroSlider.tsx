@@ -8,7 +8,7 @@ import { ArrowDownRight, ChevronLeft, ChevronRight } from "lucide-react";
 const slides = [
   {
     image:
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=2200&q=90",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=2200&q=90&fm=avif",
     alt: "Contemporary luxury home in New Delhi",
     eyebrow: "CURATED HOMES. CONSIDERED LIVING.",
     titleLine1: "Find a place",
@@ -21,7 +21,7 @@ const slides = [
   },
   {
     image:
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=2200&q=90",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=2200&q=90&fm=avif",
     alt: "Architectural villa in Gurugram",
     eyebrow: "GOLF COURSE ROAD · GURUGRAM",
     titleLine1: "Architecture",
@@ -34,7 +34,7 @@ const slides = [
   },
   {
     image:
-      "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=2200&q=90",
+      "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=2200&q=90&fm=avif",
     alt: "Modern residence in Noida",
     eyebrow: "SECTOR 44 · NOIDA",
     titleLine1: "Elevated",
@@ -47,7 +47,7 @@ const slides = [
   },
   {
     image:
-      "https://images.unsplash.com/photo-1497366216548-37526070297c?w=2200&q=90",
+      "https://images.unsplash.com/photo-1497366216548-37526070297c?w=2200&q=90&fm=avif",
     alt: "Grade-A commercial workspace in Delhi NCR",
     eyebrow: "PRIME COMMERCIAL · DELHI NCR",
     titleLine1: "Spaces built",
@@ -98,7 +98,7 @@ export default function HeroSlider() {
         <h1>
           {active.titleLine1}
           <br />
-          <em>{active.titleEm}</em>
+          <em style={{ color: "#fd7501" }}>{active.titleEm}</em>
         </h1>
         <p>{active.subtitle}</p>
         <Link href={active.href} className="hero-discover">

@@ -23,6 +23,7 @@ export default function SearchPanel() {
         </label>
         <button
           className="button button-gold search-submit"
+          style={{ backgroundColor: "#fd7501", borderColor: "#fd7501" }}
           onClick={() =>
             router.push(
               city === "Any location"

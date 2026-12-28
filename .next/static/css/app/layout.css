@@ -345,12 +345,10 @@ textarea {
 .hero-shade {
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    90deg,
-    rgba(14, 27, 39, 0.78),
-    rgba(14, 27, 39, 0.28) 60%,
-    rgba(14, 27, 39, 0.1)
-  );
+  background: linear-gradient(90deg,
+      rgba(14, 27, 39, 0.78),
+      rgba(14, 27, 39, 0.28) 60%,
+      rgba(14, 27, 39, 0.1));
 }
 .hero-content {
   position: relative;
@@ -360,7 +358,7 @@ textarea {
   font-size: 9px;
   letter-spacing: 2.1px;
   font-weight: 700;
-  color: #f47700;
+  color: #fd7501;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -394,7 +392,7 @@ textarea {
   color: #ff9a3d;
   font-weight: 500;
 }
-.hero-content > p {
+.hero-content>p {
   font-size: 14px;
   line-height: 1.9;
   color: #e0e2e2;
@@ -484,7 +482,7 @@ textarea {
 .search-fields label {
   display: block;
 }
-.search-fields label > span {
+.search-fields label>span {
   display: block;
   color: #9a9d9d;
   font-size: 8px;
@@ -675,7 +673,7 @@ textarea {
 .editorial h2 em {
   color: #ff8a1c;
 }
-.editorial-copy > p {
+.editorial-copy>p {
   max-width: 380px;
   color: #c3cbd0;
   line-height: 1.9;
@@ -756,11 +754,11 @@ textarea {
   grid-template-columns: repeat(3, 1fr) 1.2fr;
   align-items: center;
 }
-.stats-inner > div {
+.stats-inner>div {
   border-right: 1px solid #deded8;
   padding: 8px 30px;
 }
-.stats-inner > div:first-child {
+.stats-inner>div:first-child {
   padding-left: 0;
 }
 .stats-inner strong {
@@ -773,7 +771,7 @@ textarea {
 .stats-inner strong span {
   color: var(--gold);
 }
-.stats-inner > div > span {
+.stats-inner>div>span {
   display: block;
   font-size: 9px;
   color: #81898d;
@@ -940,7 +938,7 @@ textarea {
   letter-spacing: 1.7px;
   color: #8b9295;
 }
-.enquiry-card > strong {
+.enquiry-card>strong {
   font-family: "Playfair Display";
   font-size: 32px;
   display: block;
@@ -1027,7 +1025,7 @@ textarea {
 .contact-intro h1 {
   font-size: 58px;
 }
-.contact-intro > p {
+.contact-intro>p {
   color: #7e878c;
   line-height: 1.9;
   max-width: 390px;
@@ -1086,7 +1084,7 @@ textarea {
 .contact-form textarea {
   resize: vertical;
 }
-.contact-form > small {
+.contact-form>small {
   display: block;
   color: #9a9d9b;
   font-size: 8px;
@@ -1114,7 +1112,7 @@ textarea {
   padding: 20px 0;
   border-bottom: 1px solid var(--line);
 }
-.agent-info > span {
+.agent-info>span {
   font-size: 9px;
   color: var(--gold);
   letter-spacing: 0.8px;
@@ -1175,8 +1173,8 @@ textarea {
   color: #ff8a1c;
   margin: 6px 0 23px;
 }
-.footer-top > div:not(:first-child) > a,
-.footer-top > div > p {
+.footer-top>div:not(:first-child)>a,
+.footer-top>div>p {
   display: flex;
   align-items: center;
   gap: 6px;
@@ -1214,17 +1212,17 @@ textarea {
   color: white;
   margin-bottom: 25px;
 }
-.admin-sidebar > p {
+.admin-sidebar>p {
   font-size: 8px;
   letter-spacing: 1.5px;
   color: #81909b;
 }
-.admin-sidebar > a:not(.brand) {
+.admin-sidebar>a:not(.brand) {
   font-size: 11px;
   padding: 12px;
   color: #b8c3cb;
 }
-.admin-sidebar > a.selected {
+.admin-sidebar>a.selected {
   background: #ffffff13;
   color: #fff;
   border-left: 2px solid var(--gold);
@@ -1252,7 +1250,7 @@ textarea {
   align-items: center;
   margin-bottom: 35px;
 }
-.admin-top > div > span {
+.admin-top>div>span {
   font-size: 8px;
   letter-spacing: 1.5px;
   color: #92999d;
@@ -1269,7 +1267,7 @@ textarea {
   grid-template-columns: repeat(4, 1fr);
   gap: 15px;
 }
-.admin-stats > div {
+.admin-stats>div {
   background: #fff;
   border: 1px solid #eceef0;
   padding: 20px;
@@ -1472,10 +1470,10 @@ td small {
     grid-template-columns: 1fr 1fr;
     gap: 25px;
   }
-  .stats-inner > div {
+  .stats-inner>div {
     padding: 8px 12px;
   }
-  .stats-inner > div:first-child {
+  .stats-inner>div:first-child {
     padding-left: 12px;
   }
   .stats-inner .stats-cta {
@@ -1546,7 +1544,7 @@ td small {
     grid-template-columns: 1fr 1fr;
     gap: 30px;
   }
-  .footer-top > div:first-child {
+  .footer-top>div:first-child {
     grid-column: 1/-1;
   }
   .footer-bottom {
@@ -1571,7 +1569,7 @@ td small {
     grid-template-columns: 1fr 1fr;
     gap: 8px;
   }
-  .admin-stats > div {
+  .admin-stats>div {
     padding: 13px;
   }
   .admin-table-wrap {
@@ -1641,7 +1639,13 @@ td small {
   object-fit: contain;
   display: block;
 }
-h1, h2, h3, .editorial h2, .section h2, .final-cta h2, .location-tile span {
+h1,
+h2,
+h3,
+.editorial h2,
+.section h2,
+.final-cta h2,
+.location-tile span {
   font-family: var(--font-serif), "Playfair Display", serif;
 }
 .mobile-drawer {
@@ -1974,7 +1978,94 @@ h1, h2, h3, .editorial h2, .section h2, .final-cta h2, .location-tile span {
   color: #5b6368;
   max-width: 780px;
 }
-
+.trust-band {
+  background: #101b28;
+  color: #fff;
+  padding: 28px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.trust-icon {
+  color: #c9a86a;
+  flex-shrink: 0;
+}
+.trust-item strong {
+  display: block;
+  font-family: var(--font-serif), "Playfair Display", serif;
+  font-size: 20px;
+  color: #fff;
+}
+.trust-item span {
+  font-size: 12px;
+  color: #a9b2ba;
+}
+@media (max-width: 900px) {
+  .trust-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 520px) {
+  .trust-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.how-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.how-card {
+  border-top: 2px solid #101b28;
+  padding-top: 22px;
+}
+.how-num {
+  display: inline-block;
+  font-family: var(--font-serif), "Playfair Display", serif;
+  font-size: 28px;
+  color: #c9a86a;
+  margin-bottom: 12px;
+}
+.how-card h3 {
+  font-size: 20px;
+  margin: 0 0 8px;
+  color: #101b28;
+}
+.how-card p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #5b6368;
+  margin: 0;
+}
+@media (max-width: 1024px) {
+  .how-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .how-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.editorial-btn {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.45);
+  transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+.editorial-btn:hover {
+  background-color: #fd7501;
+  border-color: #fd7501;
+  color: #fff;
+  transform: translateY(-2px);
+}
 /*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[2].use[1]!./node_modules/next/dist/build/webpack/loaders/next-font-loader/index.js??ruleSet[1].rules[14].oneOf[2].use[2]!./node_modules/next/font/google/target.css?{"path":"app\\layout.tsx","import":"Playfair_Display","arguments":[{"subsets":["latin"],"weight":["400","500","600","700"],"style":["normal","italic"],"variable":"--font-serif","display":"swap"}],"variableName":"playfair"} ***!
   \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/

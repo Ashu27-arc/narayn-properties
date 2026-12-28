@@ -6,7 +6,7 @@ import { ChevronLeft, ChevronRight, Quote } from "lucide-react";
 const testimonials = [
   {
     quote:
-      "Narayan Properties understood exactly what our family needed—quiet surroundings, natural light, and a seamless RERA-verified handover in Gurugram.",
+      "Narayn Properties understood exactly what our family needed—quiet surroundings, natural light, and a seamless RERA-verified handover in Gurugram.",
     name: "Aarav & Meera Kapoor",
     role: "Homeowners · Golf Course Road, Gurugram",
   },
