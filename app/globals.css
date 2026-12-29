@@ -2356,3 +2356,20 @@ h3,
 .popup-success p {
   margin: 4px 0 0;
 }
+
+@media (max-width: 760px) {
+  .popup-backdrop {
+    padding: 14px;
+  }
+  .popup-card {
+    padding: 24px 18px;
+    border-radius: 14px;
+  }
+  .popup-card h2 {
+    font-size: 24px;
+  }
+  .footer-link,
+  .contact-details a {
+    word-break: break-word;
+  }
+}

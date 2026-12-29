@@ -2180,6 +2180,22 @@ h3,
 .popup-success p {
   margin: 4px 0 0;
 }
+@media (max-width: 760px) {
+  .popup-backdrop {
+    padding: 14px;
+  }
+  .popup-card {
+    padding: 24px 18px;
+    border-radius: 14px;
+  }
+  .popup-card h2 {
+    font-size: 24px;
+  }
+  .footer-link,
+  .contact-details a {
+    word-break: break-word;
+  }
+}
 
 /*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[2].use[1]!./node_modules/next/dist/build/webpack/loaders/next-font-loader/index.js??ruleSet[1].rules[14].oneOf[2].use[2]!./node_modules/next/font/google/target.css?{"path":"app\\layout.tsx","import":"Playfair_Display","arguments":[{"subsets":["latin"],"weight":["400","500","600","700"],"style":["normal","italic"],"variable":"--font-serif","display":"swap"}],"variableName":"playfair"} ***!
