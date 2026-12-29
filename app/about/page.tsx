@@ -5,7 +5,7 @@ export default function About() {
   return (
     <section className="inner-page container">
       <div className="eyebrow">
-        <span /> A LITTLE ABOUT NARAYAN
+        <span /> A LITTLE ABOUT NARAYN
       </div>
       <h1>
         Real estate, made
@@ -19,7 +19,7 @@ export default function About() {
             the stories you keep.
           </p>
           <p className="body-copy">
-            Narayan Properties is built around a simple belief: finding the
+            Narayn Properties is built around a simple belief: finding the
             right place deserves thoughtful advice, honest conversations and
             attention to the details that matter. We bring local knowledge and a
             people-first approach to every search.

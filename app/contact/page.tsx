@@ -20,13 +20,17 @@ export default function Contact() {
         </p>
         <div className="contact-details">
           <div>
-            <Mail /> <span>hello@narayanproperties.in</span>
+            <Mail />{" "}
+            <a href="mailto:hello@narayanproperties.in">
+              hello@narayanproperties.in
+            </a>
           </div>
           <div>
-            <Phone /> <span>+91 12345 67890</span>
+            <Phone />{" "}
+            <a href="tel:+917015267774">+91 7015267774</a>
           </div>
           <div>
-            <MapPin /> <span>New Delhi, India</span>
+            <MapPin /> <span>Faridabad, Haryana, India</span>
           </div>
         </div>
       </div>
@@ -56,8 +60,8 @@ export default function Contact() {
           <label>
             I’m interested in
             <select>
-              <option>Buying a property</option>
-              <option>Renting a property</option>
+              {/* <option>Buying a property</option>
+              <option>Renting a property</option> */}
               <option>Commercial property</option>
               <option>Selling a property</option>
               <option>Other</option>

@@ -3,6 +3,7 @@ import { Playfair_Display, DM_Sans } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { MessageCircle } from "lucide-react";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -54,6 +55,15 @@ export default function RootLayout({
         <Header />
         <main>{children}</main>
         <Footer />
+        <a
+          href="https://wa.me/917015267774"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="whatsapp-float"
+          aria-label="Chat on WhatsApp"
+        >
+          <MessageCircle size={24} />
+        </a>
       </body>
     </html>
   );

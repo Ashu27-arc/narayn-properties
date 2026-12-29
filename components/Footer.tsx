@@ -45,20 +45,26 @@ export default function Footer() {
           <h4>Company</h4>
           <Link href="/about">About us</Link>
           <Link href="/contact">Contact</Link>
-          <Link href="/admin">Admin preview</Link>
+          {/* <Link href="/admin">Admin preview</Link> */}
         </div>
         <div>
           <h4>Get in touch</h4>
-          <p>hello@narayanproperties.in</p>
-          <p>+91 12345 67890</p>
-          <p>India</p>
+          <p>
+            <a href="mailto:hello@narayanproperties.in">
+              hello@narayanproperties.in
+            </a>
+          </p>
+          <p>
+            <a href="tel:+917015267774">+91 7015267774</a>
+          </p>
+          <p>Faridabad, Haryana, India</p>
           <Link className="footer-link" href="/contact">
             Send an enquiry <ArrowUpRight size={15} />
           </Link>
         </div>
       </div>
       <div className="container footer-bottom">
-        <span>© 2026 Narayan Properties. All rights reserved.</span>
+        <span>© 2026 Narayn Properties. All rights reserved.</span>
         <span>Privacy · Terms · RERA information</span>
       </div>
     </footer>
