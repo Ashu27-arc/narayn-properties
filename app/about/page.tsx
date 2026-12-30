@@ -28,7 +28,7 @@ export default function About() {
           </p>
           <Link
             href="/contact"
-            className="mt-8 inline-flex items-center gap-2 bg-[#071b59] px-7 py-3.5 text-xs font-semibold tracking-[1.2px] text-white uppercase transition-colors hover:bg-[#fd7501]"
+            className="mt-8 inline-flex items-center gap-2 bg-[#071b59] px-7 py-3.5 text-xs font-semibold tracking-[1.2px] !text-white uppercase transition-colors hover:bg-[#fd7501]"
           >
             Meet your property partner <ArrowUpRight size={16} />
           </Link>

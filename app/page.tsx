@@ -480,7 +480,7 @@ export default function Home() {
         </Reveal>
         <Link
           href="/contact"
-          className="inline-flex items-center gap-2 bg-[#071b59] px-7 py-4 text-xs font-semibold tracking-[1.2px] text-white uppercase transition-colors hover:bg-[#fd7501]"
+          className="inline-flex items-center gap-2 bg-[#071b59] px-7 py-4 text-xs font-semibold tracking-[1.2px] !text-white uppercase transition-colors hover:bg-[#fd7501]"
           title="Start a conversation with Narayan Properties"
         >
           Start a conversation <ArrowRight size={17} />

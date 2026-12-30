@@ -767,6 +767,9 @@
     --tw-tracking: var(--tracking-widest);
     letter-spacing: var(--tracking-widest);
   }
+  .\!text-white {
+    color: var(--color-white) !important;
+  }
   .text-\[\#5b6368\] {
     color: #5b6368;
   }
@@ -1063,9 +1066,11 @@ body {
   font-family: var(--font-sans), "DM Sans", sans-serif;
   font-size: 14px;
 }
-a {
-  text-decoration: none;
-  color: inherit;
+@layer base {
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
 }
 button,
 input,
