@@ -21,7 +21,8 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Narayn Properties | Luxury Homes, Residential & Commercial Real Estate in Delhi NCR",
+  title:
+    "Narayn Properties | Luxury Homes, Residential & Commercial Real Estate in Delhi NCR",
   description:
     "Discover curated luxury homes, villas, apartments, and prime commercial spaces across New Delhi, Gurugram, and Noida with Narayan Properties. Trusted RERA-registered real estate advisory.",
   keywords: [
@@ -51,7 +52,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${playfair.variable} ${dmSans.variable}`}>
-      <body>
+      <body className="bg-white text-[#17233f] antialiased">
         <Header />
         <main>{children}</main>
         <Footer />
@@ -59,7 +60,7 @@ export default function RootLayout({
           href="https://wa.me/917015267774"
           target="_blank"
           rel="noopener noreferrer"
-          className="whatsapp-float"
+          className="fixed right-6 bottom-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition-transform hover:scale-105"
           aria-label="Chat on WhatsApp"
         >
           <MessageCircle size={24} />
