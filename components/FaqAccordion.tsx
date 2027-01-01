@@ -6,11 +6,11 @@ import { Plus, Minus } from "lucide-react";
 const faqs = [
   {
     q: "Are all properties listed with Narayan Properties RERA-verified?",
-    a: "Yes. Every residential and commercial project we represent across New Delhi, Gurugram, and Noida undergoes strict RERA registration, title, and legal due diligence before being presented to our clients.",
+    a: "Yes. Every residential and commercial project we represent across Faridabad, Mathura, and Vrindavan undergoes strict RERA registration, title, and legal due diligence before being presented to our clients.",
   },
   {
-    q: "Which prime locations in Delhi NCR do you specialize in?",
-    a: "We specialize in South & Central New Delhi, Gurugram (Golf Course Road, DLF Phase 1–5, Sohna Road), and Noida (Sector 44, Sector 150, and Noida Expressway).",
+    q: "Which prime locations do you specialize in?",
+    a: "We specialize in Faridabad (Sector 15, Surajkund Road), Mathura (NH-19 Highway, Dholi Pyau), and Vrindavan (Chhatikara Road, Prem Mandir Road).",
   },
   {
     q: "Do you assist NRI buyers and commercial real estate investors?",

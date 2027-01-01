@@ -9,52 +9,52 @@ const slides = [
   {
     image:
       "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=2200&q=90&fm=avif",
-    alt: "Contemporary luxury home in New Delhi",
+    alt: "Contemporary luxury home in Faridabad",
     eyebrow: "CURATED HOMES. CONSIDERED LIVING.",
     titleLine1: "Find a place",
     titleEm: "to belong.",
     subtitle:
       "Exceptional properties, thoughtfully matched to the way you want to live.",
-    caption: "A quieter kind of luxury · New Delhi",
+    caption: "A quieter kind of luxury · Faridabad",
     href: "/buy",
     cta: "Discover our properties",
   },
   {
     image:
       "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=2200&q=90&fm=avif",
-    alt: "Architectural villa in Gurugram",
-    eyebrow: "GOLF COURSE ROAD · GURUGRAM",
+    alt: "Architectural villa in Faridabad",
+    eyebrow: "SURAJKUND ROAD · FARIDABAD",
     titleLine1: "Architecture",
     titleEm: "with soul.",
     subtitle:
       "Private residences and penthouses crafted for light, space, and serenity.",
-    caption: "Private Villa Enclave · Gurugram",
-    href: "/buy?city=Gurugram",
-    cta: "Explore Gurugram homes",
+    caption: "Private Villa Enclave · Faridabad",
+    href: "/buy?city=Faridabad",
+    cta: "Explore Faridabad homes",
   },
   {
     image:
       "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=2200&q=90&fm=avif",
-    alt: "Modern residence in Noida",
-    eyebrow: "SECTOR 44 · NOIDA",
+    alt: "Modern residence in Vrindavan",
+    eyebrow: "CHHATIKARA ROAD · VRINDAVAN",
     titleLine1: "Elevated",
     titleEm: "city living.",
     subtitle:
       "Green boulevards, seamless connectivity, and timeless residential design.",
-    caption: "Green Park Residences · Noida",
-    href: "/buy?city=Noida",
-    cta: "Explore Noida homes",
+    caption: "Green Park Residences · Vrindavan",
+    href: "/buy?city=Vrindavan",
+    cta: "Explore Vrindavan homes",
   },
   {
     image:
       "https://images.unsplash.com/photo-1497366216548-37526070297c?w=2200&q=90&fm=avif",
-    alt: "Grade-A commercial workspace in Delhi NCR",
-    eyebrow: "PRIME COMMERCIAL · DELHI NCR",
+    alt: "Grade-A commercial workspace in Mathura",
+    eyebrow: "PRIME COMMERCIAL · MATHURA",
     titleLine1: "Spaces built",
     titleEm: "for ambition.",
     subtitle:
       "Flagship offices, retail addresses, and high-yield commercial investments.",
-    caption: "Grade-A Commercial · Delhi NCR",
+    caption: "Grade-A Commercial · Mathura",
     href: "/commercial",
     cta: "View commercial spaces",
   },

@@ -19,7 +19,7 @@ import { properties } from "@/lib/properties";
 
 const trustItems = [
   { value: "100%", label: "RERA Verified Listings" },
-  { value: "12+ Yrs", label: "Delhi NCR Market Insight" },
+  { value: "12+ Yrs", label: "Faridabad, Mathura & Vrindavan" },
   { value: "850+", label: "Successful Handovers" },
   { value: "40+", label: "Neighbourhood Experts" },
 ];
@@ -28,7 +28,7 @@ const services = [
   {
     icon: HomeIcon,
     title: "Luxury Residential",
-    desc: "Curated villas, penthouses, and boutique apartments across New Delhi, Gurugram, and Noida.",
+    desc: "Curated villas, penthouses, and boutique apartments across Faridabad, Mathura, and Vrindavan.",
     href: "/buy",
   },
   {
@@ -79,8 +79,8 @@ const jsonLd = {
   "@type": "RealEstateAgent",
   name: "Narayan Properties",
   description:
-    "Trusted luxury residential and commercial real estate advisory in New Delhi, Gurugram, and Noida.",
-  areaServed: ["New Delhi", "Gurugram", "Noida", "Delhi NCR"],
+    "Trusted luxury residential and commercial real estate advisory in Faridabad, Mathura, and Vrindavan.",
+  areaServed: ["Faridabad", "Mathura", "Vrindavan"],
   telephone: "+91-12345-67890",
   email: "hello@narayanproperties.in",
 };
@@ -286,13 +286,13 @@ export default function Home() {
         <div className="grid gap-6 md:grid-cols-3">
           <Reveal delay={60}>
             <Link
-              href="/buy?city=Noida"
+              href="/buy?city=Faridabad"
               className="group relative block aspect-[4/5] overflow-hidden bg-[#071b59]"
-              title="Explore properties in Noida"
+              title="Explore properties in Faridabad"
             >
               <Image
-                src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1000&q=85&fm=avif"
-                alt="Noida skyline and residential towers"
+                src="/faridabad-bg.avif"
+                alt="Faridabad skyline and residential towers"
                 fill
                 sizes="(max-width: 900px) 100vw, 35vw"
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -300,7 +300,7 @@ export default function Home() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
               <div className="absolute inset-x-0 bottom-0 p-7 text-white">
                 <span className="block font-['Playfair_Display',serif] text-3xl font-medium">
-                  Noida
+                  Faridabad
                 </span>
                 <small className="mt-2 inline-flex items-center gap-1.5 text-xs tracking-wider text-white/85 uppercase">
                   Explore neighbourhood <ArrowUpRight size={14} />
@@ -310,13 +310,13 @@ export default function Home() {
           </Reveal>
           <Reveal delay={140}>
             <Link
-              href="/buy?city=Gurugram"
+              href="/buy?city=Mathura"
               className="group relative block aspect-[4/5] overflow-hidden bg-[#071b59]"
-              title="Explore properties in Gurugram"
+              title="Explore properties in Mathura"
             >
               <Image
-                src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1000&q=85&fm=avif"
-                alt="Gurugram luxury residential architecture"
+                src="/mathura-bg.avif"
+                alt="Mathura luxury residential architecture"
                 fill
                 sizes="(max-width: 900px) 100vw, 33vw"
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -324,7 +324,7 @@ export default function Home() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
               <div className="absolute inset-x-0 bottom-0 p-7 text-white">
                 <span className="block font-['Playfair_Display',serif] text-3xl font-medium">
-                  Gurugram
+                  Mathura
                 </span>
                 <small className="mt-2 inline-flex items-center gap-1.5 text-xs tracking-wider text-white/85 uppercase">
                   Explore neighbourhood <ArrowUpRight size={14} />
@@ -334,13 +334,13 @@ export default function Home() {
           </Reveal>
           <Reveal delay={220}>
             <Link
-              href="/buy?city=Delhi"
+              href="/buy?city=Vrindavan"
               className="group relative block aspect-[4/5] overflow-hidden bg-[#071b59]"
-              title="Explore properties in New Delhi"
+              title="Explore properties in Vrindavan"
             >
               <Image
-                src="https://images.unsplash.com/photo-1587474260584-136574528ed5?w=1000&q=85&fm=avif"
-                alt="New Delhi heritage and avenue"
+                src="/vrindavan-bg.avif"
+                alt="Vrindavan serene residences and heritage"
                 fill
                 sizes="(max-width: 900px) 100vw, 33vw"
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -348,7 +348,7 @@ export default function Home() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
               <div className="absolute inset-x-0 bottom-0 p-7 text-white">
                 <span className="block font-['Playfair_Display',serif] text-3xl font-medium">
-                  New Delhi
+                  Vrindavan
                 </span>
                 <small className="mt-2 inline-flex items-center gap-1.5 text-xs tracking-wider text-white/85 uppercase">
                   Explore neighbourhood <ArrowUpRight size={14} />

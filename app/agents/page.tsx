@@ -5,19 +5,19 @@ const agents = [
   {
     name: "Aarav Mehta",
     role: "Senior Property Advisor",
-    area: "Noida & Greater Noida",
+    area: "Faridabad & Surajkund",
     img: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=700&q=85",
   },
   {
     name: "Rhea Kapoor",
     role: "Luxury Homes Specialist",
-    area: "Gurugram & Delhi",
+    area: "Mathura & Vrindavan",
     img: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700&q=85",
   },
   {
     name: "Kabir Sethi",
     role: "Commercial Property Advisor",
-    area: "Delhi NCR",
+    area: "Faridabad, Mathura & Vrindavan",
     img: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=700&q=85",
   },
 ];

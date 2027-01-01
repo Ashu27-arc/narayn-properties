@@ -22,20 +22,20 @@ const dmSans = DM_Sans({
 
 export const metadata: Metadata = {
   title:
-    "Narayn Properties | Luxury Homes, Residential & Commercial Real Estate in Delhi NCR",
+    "Narayn Properties | Luxury Homes, Residential & Commercial Real Estate in Faridabad, Mathura & Vrindavan",
   description:
-    "Discover curated luxury homes, villas, apartments, and prime commercial spaces across New Delhi, Gurugram, and Noida with Narayan Properties. Trusted RERA-registered real estate advisory.",
+    "Discover curated luxury homes, villas, apartments, and prime commercial spaces across Faridabad, Mathura, and Vrindavan with Narayan Properties. Trusted RERA-registered real estate advisory.",
   keywords: [
     "Narayn Properties",
-    "luxury real estate Delhi NCR",
-    "homes for sale in Gurugram",
-    "properties in Noida",
-    "New Delhi luxury villas",
+    "luxury real estate Faridabad",
+    "homes for sale in Mathura",
+    "properties in Vrindavan",
+    "Faridabad Mathura Vrindavan villas",
     "commercial real estate India",
     "RERA registered property advisor",
   ],
   openGraph: {
-    title: "Narayn Properties | Find Your Dream Property in Delhi NCR",
+    title: "Narayn Properties | Find Your Dream Property in Faridabad, Mathura & Vrindavan",
     description:
       "Exceptional residential and commercial properties thoughtfully matched to the way you want to live.",
     type: "website",

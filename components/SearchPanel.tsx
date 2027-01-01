@@ -14,10 +14,9 @@ export default function SearchPanel() {
             <MapPin size={17} />
             <select value={city} onChange={(e) => setCity(e.target.value)}>
               <option>Any location</option>
-              <option>Noida</option>
-              <option>Gurugram</option>
-              <option>Delhi</option>
-              <option>Ghaziabad</option>
+              <option>Faridabad</option>
+              <option>Mathura</option>
+              <option>Vrindavan</option>
             </select>
           </div>
         </label>

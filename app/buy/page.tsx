@@ -12,7 +12,8 @@ export default function Buy() {
         Find a home to <em className="italic text-[#fd7501]">call yours.</em>
       </h1>
       <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-[#78818a]">
-        Explore a handpicked collection of residences across Delhi NCR.
+        Explore a handpicked collection of residences across Faridabad, Mathura,
+        and Vrindavan.
       </p>
       <div className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
         {items.map((p) => (

@@ -6,21 +6,21 @@ import { ChevronLeft, ChevronRight, Quote } from "lucide-react";
 const testimonials = [
   {
     quote:
-      "Narayn Properties understood exactly what our family needed—quiet surroundings, natural light, and a seamless RERA-verified handover in Gurugram.",
+      "Narayn Properties understood exactly what our family needed—quiet surroundings, natural light, and a seamless RERA-verified handover in Faridabad.",
     name: "Aarav & Meera Kapoor",
-    role: "Homeowners · Golf Course Road, Gurugram",
+    role: "Homeowners · Surajkund Road, Faridabad",
   },
   {
     quote:
-      "Their market clarity in New Delhi and Noida saved us months of searching. Every viewing was curated, transparent, and unhurried.",
+      "Their market clarity in Mathura and Vrindavan saved us months of searching. Every viewing was curated, transparent, and unhurried.",
     name: "Vikramaditya Singh",
-    role: "Private Investor · New Delhi",
+    role: "Private Investor · Vrindavan",
   },
   {
     quote:
       "From commercial site selection to lease structuring, the team handled every detail with rare professionalism and local insight.",
     name: "Priya Nair",
-    role: "Founder, Studio Atelier · Noida",
+    role: "Founder, Studio Atelier · Mathura",
   },
 ];
 
